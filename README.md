@@ -1,5 +1,5 @@
 
-#Stock Price Forecasting — AAPL (LSTM/GRU/ARIMA)
+# Stock Price Forecasting — AAPL (LSTM/GRU/ARIMA)
 
 Objective: Forecast Apple's next-day closing price using deep learning (LSTM, GRU) benchmarked against a classical ARIMA baseline, trained on 5 years of S&P 500 historical data.
 
